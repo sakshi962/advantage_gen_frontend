@@ -1,0 +1,29 @@
+.about-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 30;
+}
+
+.about-card {
+  background: #111;
+  color: white;
+  padding: 24px;
+  border-radius: 12px;
+  max-width: 400px;
+  text-align: center;
+  box-shadow: 0 0 20px #22d3ee;
+}
+
+.about-card button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  border-radius: 12px;
+  border: none;
+  background: #7d0e79;
+  color: white;
+  cursor: pointer;
+}

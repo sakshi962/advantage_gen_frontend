@@ -1,0 +1,65 @@
+.neon-lines {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+  overflow: hidden;
+}
+
+
+.line {
+  position: absolute;
+  width: 260px;
+  height: 4px;
+  opacity: 0.8;
+  filter:
+    drop-shadow(0 0 12px rgba(34,211,238,1))
+    drop-shadow(0 0 30px rgba(59,130,246,1));
+}
+
+
+.line:nth-child(even) {
+  background: linear-gradient(90deg, transparent, #22d3ee, transparent);
+}
+
+.line:nth-child(odd) {
+  background: linear-gradient(90deg, transparent, #3b82f6, transparent);
+}
+
+
+.ltr {
+  animation: ltrMove linear infinite;
+}
+
+.rtl {
+  animation: rtlMove linear infinite;
+}
+
+
+@keyframes ltrMove {
+  from {
+    transform: translateX(-300px) rotate(-10deg);
+  }
+  to {
+    transform: translateX(130vw) rotate(-10deg);
+  }
+}
+
+@keyframes rtlMove {
+  from {
+    transform: translateX(130vw) rotate(10deg);
+  }
+  to {
+    transform: translateX(-300px) rotate(10deg);
+  }
+}
+
+
+.line:nth-child(1) { top: 12%; animation-duration: 14s; }
+.line:nth-child(2) { top: 22%; animation-duration: 18s; }
+.line:nth-child(3) { top: 32%; animation-duration: 16s; }
+.line:nth-child(4) { top: 42%; animation-duration: 20s; }
+.line:nth-child(5) { top: 52%; animation-duration: 15s; }
+.line:nth-child(6) { top: 62%; animation-duration: 19s; }
+.line:nth-child(7) { top: 72%; animation-duration: 17s; }
+.line:nth-child(8) { top: 82%; animation-duration: 22s; }
